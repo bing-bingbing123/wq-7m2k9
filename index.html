@@ -32,7 +32,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .seal{width:32px;height:32px;background:var(--red);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-size:17px;font-weight:700}
 .brand-title{font-size:15px;font-weight:800;letter-spacing:.02em}
 .brand-sub{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;color:rgba(246,243,234,.45)}
-.nav{display:flex;gap:2px;margin-left:auto;min-width:0;flex:1 1 auto;justify-content:flex-end;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.nav{display:flex;gap:2px;margin-left:auto;min-width:0;flex:1 1 auto;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .nav::-webkit-scrollbar{display:none}
 .nav-btn{flex:none;padding:8px 13px;font-size:13px;color:rgba(246,243,234,.62);border-radius:2px;white-space:nowrap}
 .nav-btn:hover{color:#fff;background:rgba(255,255,255,.07)}
@@ -118,9 +118,11 @@ h1 small{display:block;font-family:var(--sans);font-size:.34em;font-weight:400;l
 .footer{margin:40px 0 0;padding:18px 0 40px;border-top:1px solid var(--line);font-size:11.5px;color:var(--faint);line-height:1.9}
 
 @media (max-width:720px){
-  .appbar-in{height:52px;padding:0 12px;gap:8px}
-  .nav{gap:0}
-  .nav-btn{padding:6px 8px;font-size:11.5px}
+  .appbar-in{height:50px;padding:0 10px;gap:6px}
+  .brand .seal{width:26px;height:26px;font-size:14px}
+  .brand-title{font-size:12px;white-space:nowrap}
+  .nav{gap:0;flex:1 1 auto}
+  .nav-btn{padding:6px 7px;font-size:11px;letter-spacing:-.01em}
   .brand-title{font-size:14px}
   .brand-sub{display:none}
   .nav-btn{padding:7px 10px;font-size:12px}
@@ -165,7 +167,7 @@ h1 small{display:block;font-family:var(--sans);font-size:.34em;font-weight:400;l
     </div>
     <div class="chips" id="typeChips"></div>
     <div id="letterRoot"></div>
-    <div class="footer">内容整理自《作文模板》PDF（146 页）· 仅供个人学习</div>
+    <div class="footer">内容整理自《作文模板》PDF（146 页）· 仅供个人学习 · 构建 v3</div>
   </div>
 </section>
 
